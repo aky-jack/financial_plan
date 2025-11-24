@@ -1,0 +1,32 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs
+*.log
+
+# Database dumps
+*.db
+
+# IDE configs
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit cache
+.streamlit/
+
+
+# OS files
+.DS_Store
+Thumbs.db
